@@ -1,0 +1,262 @@
+/* ==========================================================
+   estilos.css - Diseño de Perfumeteca.
+   Partes:
+     1. Colores y tipografía (variables)
+     2. Estilos generales
+     3. Encabezado y menú
+     4. Secciones, tarjetas y botones
+     5. Catálogo y formularios
+     6. Tabla y pie de página
+     7. Pantallas chicas (celulares)
+   ========================================================== */
+
+/* ---------- 1. COLORES Y TIPOGRAFÍA ----------
+   Las variables se escriben una sola vez y se usan con var(--nombre).
+   Si cambiás un color acá, cambia en toda la página. */
+:root {
+  --fondo: #faf7fb;      /* color de fondo de la página */
+  --blanco: #ffffff;     /* fondo de las tarjetas */
+  --texto: #2b2330;      /* color del texto */
+  --texto-suave: #5f536a;/* texto secundario */
+  --acento: #7a2e65;     /* color principal (violeta) */
+  --suave: #f1e8f4;      /* violeta muy claro */
+  --borde: #e5dbea;      /* color de los bordes */
+  --error: #b3261e;      /* rojo para los errores */
+  --ok: #1f6f43;         /* verde para los mensajes correctos */
+}
+
+/* ---------- 2. ESTILOS GENERALES ---------- */
+
+/* box-sizing: el ancho incluye el padding y el borde (más fácil de calcular) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: "Lato", Arial, sans-serif; /* si Lato no carga, usa Arial */
+  line-height: 1.6;
+}
+
+/* Títulos: tamaños en rem (1rem = tamaño de letra base) */
+h1, h2, h3, h4 {
+  line-height: 1.25;
+  margin: 0 0 0.6rem;
+}
+h1 { font-size: 2rem; }
+h2 { font-size: 1.7rem; color: var(--acento); }
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.1rem; }
+
+p { margin: 0 0 0.9rem; }
+a { color: var(--acento); }
+
+/* Si hubiera imágenes, nunca se pasarían del ancho de su contenedor */
+img { max-width: 100%; height: auto; }
+
+/* Contorno visible al navegar con el teclado (tecla Tab) */
+:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 2px;
+}
+
+/* Enlace "Saltar al contenido": está fuera de la pantalla hasta que recibe el foco */
+.salto {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  background: var(--acento);
+  color: var(--blanco);
+  padding: 0.6rem 1rem;
+}
+.salto:focus { top: 0; }
+
+/* ---------- 3. ENCABEZADO Y MENÚ ---------- */
+.cabecera {
+  background: var(--blanco);
+  border-bottom: 3px solid var(--acento);
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Menú: lista en fila. flex-wrap hace que baje de renglón si no entra */
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem 0.6rem;
+}
+.menu a {
+  display: block;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  color: var(--texto);
+  text-decoration: none;
+}
+.menu a:hover {
+  background: var(--suave);
+  color: var(--acento);
+}
+
+/* ---------- 4. SECCIONES, TARJETAS Y BOTONES ---------- */
+
+/* Contenido centrado, con un ancho máximo para que se lea bien */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+section {
+  padding: 2.5rem 0 0.5rem;
+  scroll-margin-top: 1rem; /* deja un margen al saltar a una sección */
+}
+
+/* Grilla: columnas automáticas de al menos 250px que se acomodan solas */
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tarjeta {
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 1rem;
+}
+.tarjeta p { margin-bottom: 0.4rem; }
+
+/* Línea de datos secundarios (año, familia, país) */
+.dato {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+/* Botón principal (también se usa en enlaces) */
+.boton {
+  display: inline-block;
+  padding: 0.7rem 1.3rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--acento);
+  color: var(--blanco);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s; /* cambio suave al pasar el mouse */
+}
+.boton:hover { opacity: 0.85; }
+
+/* Preguntas frecuentes */
+details {
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  margin-bottom: 0.6rem;
+}
+summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--acento);
+}
+details p { margin: 0.6rem 0 0; }
+
+/* ---------- 5. CATÁLOGO Y FORMULARIOS ---------- */
+
+/* Los filtros se acomodan en fila y bajan de renglón si no entran */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.filtros .campo { flex: 1 1 200px; }
+
+/* Cada campo: etiqueta arriba y control abajo */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
+}
+.campo label { font-weight: 700; }
+
+input, select, textarea {
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid var(--borde);
+  border-radius: 8px;
+  background: var(--blanco);
+  color: var(--texto);
+  font: inherit;
+}
+
+/* Campo con error: borde rojo */
+.invalido { border-color: var(--error); }
+
+/* Mensaje de error bajo el campo */
+.error {
+  color: var(--error);
+  min-height: 1.4em; /* reserva el lugar para que la página no "salte" */
+}
+
+/* Formulario de contacto: no se estira de más */
+#form-contacto { max-width: 560px; }
+
+#contador { color: var(--texto-suave); }
+#c-respuesta { margin-top: 1rem; font-weight: 700; color: var(--ok); }
+
+/* ---------- 6. TABLA Y PIE DE PÁGINA ---------- */
+
+/* Si la tabla no entra en el celular, se desplaza hacia el costado */
+.tabla-scroll { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--blanco);
+  min-width: 460px;
+}
+caption {
+  text-align: left;
+  font-weight: 700;
+  padding: 0.6rem 0;
+}
+th, td {
+  text-align: left;
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid var(--borde);
+}
+thead th { background: var(--suave); }
+tfoot td { color: var(--texto-suave); font-size: 0.9rem; }
+
+/* Lista de definiciones del glosario */
+dt { font-weight: 700; color: var(--acento); }
+dd { margin: 0 0 0.6rem; }
+
+.pie {
+  margin-top: 3rem;
+  padding: 1.5rem 1rem;
+  background: var(--blanco);
+  border-top: 1px solid var(--borde);
+  color: var(--texto-suave);
+  text-align: center;
+}
+.pie p { margin: 0.2rem 0; }
+
+/* ---------- 7. PANTALLAS CHICAS ----------
+   Estas reglas solo se aplican si la pantalla mide 600px o menos de ancho */
+@media (max-width: 600px) {
+  h1 { font-size: 1.7rem; }
+  h2 { font-size: 1.45rem; }
+  section { padding-top: 2rem; }
+  .menu a { padding: 0.3rem 0.5rem; font-size: 0.95rem; }
+}

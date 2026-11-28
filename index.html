@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<!-- Perfumeteca: sitio sobre perfumes. Este es el archivo principal (index.html). -->
+<html lang="es">
+<head>
+  <!-- Codificación de caracteres: permite acentos y la letra ñ -->
+  <meta charset="UTF-8">
+  <!-- Adapta la página al ancho de celulares y tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Metadatos: datos sobre la página para buscadores y redes -->
+  <meta name="author" content="Tu Nombre y Apellido">
+  <meta name="description" content="Perfumeteca: guía simple con 10 marcas y 49 perfumes famosos, sus notas y sus familias olfativas.">
+  <meta name="keywords" content="perfumes, fragancias, notas olfativas, familias olfativas, marcas de perfumes">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+  <meta name="rating" content="general">
+  <meta name="theme-color" content="#7a2e65">
+  <!-- Open Graph y Twitter: cómo se ve el enlace al compartirlo -->
+  <meta property="og:title" content="Perfumeteca">
+  <meta property="og:description" content="Guía simple de perfumes famosos, sus notas y sus familias olfativas.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Perfumeteca">
+  <meta name="twitter:description" content="Guía simple de perfumes famosos, sus notas y sus familias olfativas.">
+
+  <!-- Título que se ve en la pestaña del navegador -->
+  <title>Perfumeteca | Guía de perfumes, marcas y notas olfativas</title>
+
+  <!-- Favicon: ícono de la pestaña. Es un emoji dentro del propio enlace, por eso no hace falta una imagen -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌸%3C/text%3E%3C/svg%3E">
+
+  <!-- Tipografía de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+
+  <!-- Hoja de estilos (el diseño está en css/estilos.css) -->
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- JavaScript (js/script.js). "defer" hace que se ejecute cuando el HTML ya cargó -->
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <!-- Enlace oculto que aparece con la tecla Tab: permite saltar directo al contenido -->
+  <a class="salto" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- ENCABEZADO: nombre del sitio y menú de navegación -->
+  <header class="cabecera">
+    <h1>Perfumeteca</h1>
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#quienes-somos">Quiénes somos</a></li>
+        <li><a href="#piramide">Pirámide olfativa</a></li>
+        <li><a href="#familias">Familias</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#marcas">Marcas</a></li>
+        <li><a href="#cuidados">Cuidados</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+        <li><a href="#glosario">Glosario</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL: las 10 secciones de la página -->
+  <main id="contenido">
+
+    <!-- 1. Inicio -->
+    <section id="inicio">
+      <h2>Inicio</h2>
+      <p>Bienvenidas y bienvenidos a Perfumeteca, una guía simple con 10 marcas famosas y 49 perfumes.</p>
+      <p>Acá vas a conocer las notas de cada fragancia, las familias olfativas y consejos para cuidar tu perfume.</p>
+      <!-- Enlace que lleva a la sección del catálogo -->
+      <a class="boton" href="#catalogo">Ver el catálogo</a>
+    </section>
+
+    <!-- 2. Quiénes somos -->
+    <section id="quienes-somos">
+      <h2>Quiénes somos</h2>
+      <p>Perfumeteca es un proyecto educativo que reúne información de perfumes conocidos de forma clara, pensada para quien recién empieza.</p>
+      <ul>
+        <li>Simple: explicamos todo sin palabras difíciles.</li>
+        <li>Ordenado: cada perfume muestra su año, su familia y sus notas.</li>
+        <li>Para todas las personas: hay perfumes para ella, para él y unisex.</li>
+      </ul>
+    </section>
+
+    <!-- 3. Pirámide olfativa -->
+    <section id="piramide">
+      <h2>La pirámide olfativa</h2>
+      <p>Un perfume no huele igual todo el tiempo: se va abriendo en tres etapas.</p>
+      <div class="grilla">
+        <article class="tarjeta">
+          <h3>Notas de salida</h3>
+          <p>Es lo primero que sentís y dura pocos minutos. Suelen ser cítricos o frescas.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Notas de corazón</h3>
+          <p>Aparecen después y le dan el carácter al perfume. Duran un par de horas.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Notas de fondo</h3>
+          <p>Es lo que queda en la piel durante horas, como la vainilla o el almizcle.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Familias olfativas -->
+    <section id="familias">
+      <h2>Familias olfativas</h2>
+      <p>Las familias agrupan los perfumes que huelen parecido.</p>
+      <ul>
+        <li><strong>Cítrica:</strong> fresca, con limón, naranja o bergamota. Ejemplo: CK One.</li>
+        <li><strong>Floral:</strong> huele a flores como rosa o jazmín. Ejemplo: Chanel N°5.</li>
+        <li><strong>Amaderada:</strong> cálida, con cedro o sándalo. Ejemplo: Bleu de Chanel.</li>
+        <li><strong>Oriental o especiada:</strong> intensa, con canela y ámbar. Ejemplo: 1 Million.</li>
+        <li><strong>Gourmand:</strong> dulce, como vainilla o caramelo. Ejemplo: La Vie Est Belle.</li>
+        <li><strong>Acuática:</strong> limpia y marina. Ejemplo: Acqua di Giò.</li>
+      </ul>
+    </section>
+
+    <!-- 5. Catálogo: JavaScript completa la lista de perfumes dentro de <div id="resultados"> -->
+    <section id="catalogo">
+      <h2>Catálogo de perfumes</h2>
+      <p>Buscá por nombre o usá los filtros para ver menos perfumes.</p>
+
+      <!-- Controles de filtro. Cada control tiene su <label> asociado con for/id -->
+      <div class="filtros">
+        <div class="campo">
+          <label for="buscar">Buscar marca o perfume</label>
+          <input type="search" id="buscar" autocomplete="off">
+        </div>
+        <div class="campo">
+          <label for="filtro-marca">Marca</label>
+          <select id="filtro-marca">
+            <option value="todas">Todas las marcas</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="filtro-para">Para quién</label>
+          <select id="filtro-para">
+            <option value="todos">Todos</option>
+            <option value="ella">Para ella</option>
+            <option value="él">Para él</option>
+            <option value="unisex">Unisex</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- aria-live avisa a los lectores de pantalla cuando cambia el número -->
+      <p id="contador" aria-live="polite"></p>
+      <div id="resultados"></div>
+    </section>
+
+    <!-- 6. Marcas -->
+    <section id="marcas">
+      <h2>Las 10 marcas</h2>
+      <p>Un vistazo rápido a cada casa de perfumes.</p>
+      <div class="grilla">
+        <article class="tarjeta">
+          <h3>Chanel</h3>
+          <p class="dato">Francia · desde 1910</p>
+          <p>Casa de moda parisina de la que nació N°5, uno de los perfumes más famosos de la historia.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Dior</h3>
+          <p class="dato">Francia · desde 1946</p>
+          <p>Casa de alta costura que une elegancia clásica con éxitos modernos como Sauvage.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Yves Saint Laurent</h3>
+          <p class="dato">Francia · desde 1961</p>
+          <p>Marca francesa conocida por fragancias audaces como Black Opium y Libre.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Giorgio Armani</h3>
+          <p class="dato">Italia · desde 1975</p>
+          <p>Marca italiana de estilo sobrio; Acqua di Giò es su gran clásico fresco.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Paco Rabanne</h3>
+          <p class="dato">Francia · desde 1966</p>
+          <p>Casa creada por un diseñador español en París, famosa por las líneas Million e Invictus.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Carolina Herrera</h3>
+          <p class="dato">Estados Unidos · desde 1981</p>
+          <p>Diseñadora venezolana radicada en Nueva York; su línea Good Girl es un éxito mundial.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Calvin Klein</h3>
+          <p class="dato">Estados Unidos · desde 1968</p>
+          <p>Marca estadounidense de estilo minimalista; CK One popularizó los perfumes unisex.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Lancôme</h3>
+          <p class="dato">Francia · desde 1935</p>
+          <p>Casa francesa símbolo de perfumes dulces y florales como La Vie Est Belle.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Jean Paul Gaultier</h3>
+          <p class="dato">Francia · desde 1982</p>
+          <p>Diseñador francés de espíritu irreverente; sus frascos con forma de torso son inconfundibles.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Tom Ford</h3>
+          <p class="dato">Estados Unidos · desde 2005</p>
+          <p>Marca de lujo estadounidense con perfumes intensos y de autor, como Black Orchid.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Cuidados -->
+    <section id="cuidados">
+      <h2>Cuidado y conservación</h2>
+      <p>Con unos pocos hábitos, tu perfume dura más y huele mejor.</p>
+      <ol>
+        <li>Guardalo lejos del sol y del calor, preferentemente en su caja.</li>
+        <li>Evitá guardarlo en el baño: la humedad lo altera.</li>
+        <li>Aplicalo sobre la piel hidratada, en muñecas y cuello.</li>
+        <li>No frotes las muñecas: eso rompe las notas de salida.</li>
+        <li>Mantené el frasco bien cerrado después de usarlo.</li>
+      </ol>
+    </section>
+
+    <!-- 8. Preguntas frecuentes. <details> se abre y se cierra sin JavaScript -->
+    <section id="preguntas">
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Cuánto dura un perfume en la piel?</summary>
+        <p>Depende de su concentración y de la piel: desde unas horas hasta más de ocho.</p>
+      </details>
+      <details>
+        <summary>¿Qué diferencia hay entre Eau de Toilette y Eau de Parfum?</summary>
+        <p>La Eau de Parfum tiene más esencia, así que suele ser más intensa y durar más.</p>
+      </details>
+      <details>
+        <summary>¿Un perfume huele igual en todas las personas?</summary>
+        <p>No. La piel y la temperatura influyen en cómo se percibe.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto perfume conviene usar?</summary>
+        <p>Entre dos y cuatro pulverizaciones suelen alcanzar.</p>
+      </details>
+      <details>
+        <summary>¿Qué significa unisex?</summary>
+        <p>Que su aroma no está pensado para un solo público: lo puede usar cualquier persona.</p>
+      </details>
+    </section>
+
+    <!-- 9. Glosario y tabla de concentraciones -->
+    <section id="glosario">
+      <h2>Glosario y concentraciones</h2>
+      <!-- dl = lista de definiciones: dt es el término y dd su significado -->
+      <dl>
+        <dt>Acorde</dt>
+        <dd>Combinación de varias notas que forma un aroma nuevo.</dd>
+        <dt>Estela</dt>
+        <dd>El rastro de perfume que queda en el aire cuando pasás.</dd>
+        <dt>Fijación</dt>
+        <dd>El tiempo que el perfume permanece en la piel.</dd>
+      </dl>
+
+      <!-- Tabla: se usa porque son datos organizados en filas y columnas -->
+      <div class="tabla-scroll">
+        <table>
+          <caption>Tipos de perfume según su concentración (valores aproximados)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tipo</th>
+              <th scope="col">Esencia</th>
+              <th scope="col">Duración aproximada</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Eau de Cologne</th><td>2 a 4 %</td><td>1 a 2 horas</td></tr>
+            <tr><th scope="row">Eau de Toilette</th><td>5 a 15 %</td><td>3 a 5 horas</td></tr>
+            <tr><th scope="row">Eau de Parfum</th><td>15 a 20 %</td><td>6 a 8 horas</td></tr>
+            <tr><th scope="row">Parfum</th><td>20 a 30 %</td><td>8 horas o más</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td colspan="3">Los valores cambian según la marca y la piel de cada persona.</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- 10. Contacto. novalidate: la validación la hace nuestro JavaScript -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Querés sugerir un perfume o corregir un dato? Escribinos.</p>
+      <form id="form-contacto" novalidate>
+        <div class="campo">
+          <label for="c-nombre">Nombre</label>
+          <input type="text" id="c-nombre" autocomplete="name">
+          <!-- role="alert": los lectores de pantalla leen el error apenas aparece -->
+          <small id="e-nombre" class="error" role="alert"></small>
+        </div>
+        <div class="campo">
+          <label for="c-email">Correo electrónico</label>
+          <input type="email" id="c-email" autocomplete="email">
+          <small id="e-email" class="error" role="alert"></small>
+        </div>
+        <div class="campo">
+          <label for="c-mensaje">Mensaje</label>
+          <textarea id="c-mensaje" rows="4"></textarea>
+          <small id="e-mensaje" class="error" role="alert"></small>
+        </div>
+        <button type="submit" class="boton">Enviar mensaje</button>
+        <p id="c-respuesta" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <p>© 2026 Perfumeteca. Proyecto educativo. Las notas y los datos son orientativos.</p>
+    <p>
+      Referencia recomendada:
+      <!-- target="_blank" abre el enlace en una pestaña nueva; rel="noopener noreferrer" es por seguridad -->
+      <a href="https://www.fragrantica.es" target="_blank" rel="noopener noreferrer">Fragrantica (se abre en una pestaña nueva)</a>
+    </p>
+  </footer>
+</body>
+</html>
